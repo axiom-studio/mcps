@@ -1,4 +1,4 @@
-name: Supabase MCP
+name: Supabase
 summary: Official Supabase MCP server for managing Supabase projects, databases, auth, storage, edge functions, and SQL workflows from AI agents.
 category: database
 tags:

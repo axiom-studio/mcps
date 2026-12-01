@@ -1,4 +1,4 @@
-name: PEDUMO MCP
+name: PEDUMO
 summary: Local JS/TS code and declared-license review, JSON/hash/risk utilities, and read-only PEDUMO project context via stdio or HTTP.
 category: development
 tags:

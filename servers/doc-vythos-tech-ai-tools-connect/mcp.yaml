@@ -1,4 +1,4 @@
-name: Vythos MCP
+name: Vythos
 summary: Gives Claude, Cursor or any MCP client your agency’s rules (rate card, terms, brand voice, client rules) before it drafts, and checks drafts against them, citing the rule broken. Hosted. Needs a Vythos account; the Free plan works.
 category: memory
 tags:

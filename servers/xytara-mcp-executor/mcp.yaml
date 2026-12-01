@@ -1,4 +1,4 @@
-name: xytara MCP Executor
+name: xytara
 summary: Pay-per-call MCP tools for agents, settled with x402 (USDC on Base mainnet). 17 tools — text/data utilities plus x402/EVM-native. No API keys.
 category: development
 tags:

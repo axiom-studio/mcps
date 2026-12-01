@@ -1,4 +1,4 @@
-name: OpenAlex MCP Server
+name: OpenAlex
 summary: Search OpenAlex papers, authors, institutions and citations. Hosted on Apify; needs an Apify token.
 category: search
 tags:

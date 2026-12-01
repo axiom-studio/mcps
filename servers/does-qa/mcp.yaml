@@ -1,4 +1,4 @@
-name: DoesQA MCP
+name: DoesQA
 summary: DoesQA MCP connects coding agents to DoesQA, the no-code end-to-end web testing platform. Agents get 50+ tools to create Flows and Elements, start runs on hosted browsers and triage results, while real browsers decide pass and fail. Requires a DoesQA account.
 category: development
 tags:

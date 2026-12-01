@@ -1,4 +1,4 @@
-name: Geonode Scraper MCP
+name: Geonode Scraper
 summary: Scrape, crawl and map websites and search the web from AI agents. Hosted remote MCP server by Geonode; extract works without an API key.
 category: web-scraping
 tags:

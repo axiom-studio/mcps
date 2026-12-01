@@ -1,4 +1,4 @@
-name: Nimbus BCI MCP
+name: Nimbus BCI
 summary: 'Hosted MCP for brain-computer interface research: run EEG experiments on public datasets, compare foundation models, and submit to a verified BCI leaderboard. 60 tools, OAuth login, local or remote.'
 category: other
 tags:

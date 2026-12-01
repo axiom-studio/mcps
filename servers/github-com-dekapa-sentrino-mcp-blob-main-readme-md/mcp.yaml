@@ -1,4 +1,4 @@
-name: Sentrino-mcp
+name: Sentrino
 summary: Agentic AI pipeline that searches financial news, scores sentiment, and delivers an interactive price-volume-sentiment score dashboard — triggered by a single command inside Claude.
 category: finance
 tags:

@@ -1,4 +1,4 @@
-name: Sendly MCP
+name: Sendly
 summary: Send transactional email, run campaigns, and manage contacts, lists and segments in Sendly. Remote server with OAuth sign-in.
 category: communication
 tags:

@@ -1,4 +1,4 @@
-name: DeepLedger — QuickBooks Online MCP Server
+name: DeepLedger — QuickBooks Online
 summary: Hosted QuickBooks Online MCP server built by two accountants, a CPA and a Chartered Accountant. Works with Claude, ChatGPT, Copilot, Gemini, Grok, Perplexity, Cursor, Codex, Ollama, LangChain, CrewAI and any MCP client. Record transactions, review bank feeds, run reports and manage multiple companies from one connection. Also supports Intuit Enterprise Suite. Nothing to install.
 category: finance
 tags:

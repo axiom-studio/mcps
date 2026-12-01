@@ -1,4 +1,4 @@
-name: StackSpend MCP
+name: StackSpend
 summary: Query cloud and AI spend summaries, forecasts and anomalies through StackSpend's MCP server. Business subscription required. Hosted OAuth and local npm modes. Submitted by Andrew Day, founder of StackSpend.
 category: cloud-service
 tags:

@@ -1,4 +1,4 @@
-name: Pinafly UAT MCP
+name: Pinafly UAT
 summary: Your coding agent finishes a feature and hands you a UAT link. You walk it on the real app and pin what is wrong. The agent reads each pin, fixes it and reports back. Only a person marks a fix verified. 6 tools, OAuth sign-in, works with Claude Code and any MCP client.
 category: development
 tags:

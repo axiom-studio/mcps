@@ -1,4 +1,4 @@
-name: AurasPay Merchant MCP
+name: AurasPay Merchant
 summary: Review scoped merchant payments and prepare payment links with OAuth and separate human approval for changes.
 category: finance
 tags:

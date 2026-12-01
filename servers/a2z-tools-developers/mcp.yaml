@@ -1,4 +1,4 @@
-name: A2Z Tools MCP
+name: A2Z Tools
 summary: 'Hosted, read-only MCP server with 68 website and domain checks: SSL/TLS certificates, DNS records, SPF/DKIM/DMARC email authentication, WHOIS, HTTP and security headers, redirects and more. Remote Streamable HTTP endpoint at https://a2z.tools/mcp, no install; free tier with an optional API key.'
 category: development
 tags:

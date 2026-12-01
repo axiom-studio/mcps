@@ -1,4 +1,4 @@
-name: JustBlogged MCP
+name: JustBlogged
 summary: 'Remote MCP server for JustBlogged: create, edit, schedule and publish blog posts and pages, upload images and manage blogs from Claude, Cursor or any MCP client. OAuth sign-in.'
 category: productivity
 tags:

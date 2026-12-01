@@ -1,4 +1,4 @@
-name: GPT-Video MCP
+name: GPT-Video
 summary: Remote MCP server for GPT-Video, the AI video editor you direct by chat. Claude, ChatGPT, Cursor and other MCP clients can create a project, find the strong moments in a video you uploaded, caption and reframe them to vertical, and get an MP4 back. Eight tools, edits only (no generated images, video or audio).
 category: other
 tags:

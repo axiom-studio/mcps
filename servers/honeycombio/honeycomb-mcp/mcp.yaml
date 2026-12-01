@@ -1,4 +1,4 @@
-name: Honeycomb MCP
+name: Honeycomb
 summary: Interact with Honeycomb observability data using the Model Context Protocol.
 category: cloud-service
 tags:

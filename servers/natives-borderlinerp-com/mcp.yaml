@@ -1,4 +1,4 @@
-name: RedM Natives MCP
+name: RedM Natives
 summary: 'Look up RedM / RDR3 natives: exact signatures, hashes and Lua/JS/C# calls, plus enums, blip sprites/styles, ped models, animations and joaat hashing.'
 category: development
 tags:

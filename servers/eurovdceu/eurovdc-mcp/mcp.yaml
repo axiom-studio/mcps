@@ -1,4 +1,4 @@
-name: EuroVDC MCP Server
+name: EuroVDC
 summary: Live EUR hosting catalog, domain search, AI server recommendations, and Phase 1 agent checkout for EuroVDC. Remote HTTP MCP — public tools work without an API key.
 category: cloud-service
 tags:

@@ -1,4 +1,4 @@
-name: Zyte MCP
+name: Zyte
 summary: Official Zyte MCP server to give you agent web access via Zyte API, extract data, render pages, and manage your Scrapy Cloud projects.
 category: web-scraping
 tags:

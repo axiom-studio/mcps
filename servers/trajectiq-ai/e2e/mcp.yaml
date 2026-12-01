@@ -1,4 +1,4 @@
-name: Playwright E2E MCP
+name: Playwright E2E
 summary: 'Run, debug and inspect Playwright end-to-end tests from any AI agent: structured results with file:line failure diagnostics, live DOM inspection, selector validation, visual diffs and flaky-test diagnosis.'
 category: development
 tags:

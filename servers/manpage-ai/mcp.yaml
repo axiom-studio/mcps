@@ -1,4 +1,4 @@
-name: Man Page MCP
+name: Man Page
 summary: Search and read Linux manual pages with version-aware lookup, helping AI assistants find accurate documentation for commands, libraries, and configuration files.
 category: development
 tags:

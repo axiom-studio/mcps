@@ -1,4 +1,4 @@
-name: Proxmint MCP
+name: Proxmint
 summary: 'Hosted MCP server for Proxmint proxies: check pricing, balance and usage, generate proxy lines with country or city targeting and sticky sessions, and test a connection.'
 category: web-scraping
 tags:

@@ -1,4 +1,4 @@
-name: Cashflow Calendar MCP
+name: Cashflow Calendar
 summary: 通过 MCP 查询现金流余额和收支、管理交易与循环计划。需 Pro 账户及用户自己的 API Key，文档说明接入 Claude、Cursor 等客户端的方法。
 category: finance
 tags:

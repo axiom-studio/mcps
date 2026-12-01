@@ -1,4 +1,4 @@
-name: Sentry MCP
+name: Sentry
 summary: Official Sentry MCP server for investigating issues, error reports, traces, and performance monitoring data from AI coding agents.
 category: development
 tags:

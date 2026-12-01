@@ -1,4 +1,4 @@
-name: ImgKits MCP
+name: ImgKits
 summary: ImgKits MCP exposes MinerU document→Markdown/OCR/tables, TransMonkey translation, and MarkAny watermark tools to MCP clients over Streamable HTTP.
 category: productivity
 tags:

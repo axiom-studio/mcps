@@ -1,4 +1,4 @@
-name: TONNode MCP
+name: TONNode
 summary: 'MCP server for TON over native ADNL liteservers: balances, jettons, transaction history, get-methods, non-custodial DEX and cross-chain swap building, wallet generation.'
 category: finance
 tags:

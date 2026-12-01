@@ -1,4 +1,4 @@
-name: RudderStack MCP
+name: RudderStack
 summary: 'Hosted MCP server that lets AI assistants debug RudderStack pipelines: delivery errors, warehouse loads, tracking plan violations and transformations.'
 category: development
 tags:

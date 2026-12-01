@@ -1,4 +1,4 @@
-name: Pinlyx CRM MCP Server
+name: Pinlyx CRM
 summary: 'Remote MCP server for the Pinlyx CRM: 76 tools, 21 resources and 15 prompts so Claude, Cursor, VS Code or ChatGPT can search contacts, read the omnichannel inbox (Telegram, WhatsApp, Instagram, X, email), draft replies, move deals and run outreach sequences over an authenticated Streamable HTTP endpoint.'
 category: communication
 tags:

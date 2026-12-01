@@ -1,4 +1,4 @@
-name: GovContractScout MCP
+name: GovContractScout
 summary: MCP server exposing GovContractScout's US state & local government contracts API to AI agents — search contracts, get details, NAICS lookup, AI match scoring.
 category: development
 tags:

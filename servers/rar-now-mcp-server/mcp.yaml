@@ -1,4 +1,4 @@
-name: RAR.now MCP Server
+name: RAR.now
 summary: Convert RAR archives to ZIP, 7Z and TAR through MCP-compatible AI clients, with remote job status and API usage tools.
 category: file-system
 tags:

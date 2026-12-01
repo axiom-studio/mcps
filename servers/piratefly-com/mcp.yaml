@@ -1,4 +1,4 @@
-name: Piratefly MCP
+name: Piratefly
 summary: 'Tells you whether a flight price is good right now, from 90 days of observed fares: buy-now verdict, cheapest months to fly, and how far ahead to book.'
 category: database
 tags:

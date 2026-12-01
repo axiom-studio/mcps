@@ -1,4 +1,4 @@
-name: BlockVectra Docs MCP
+name: BlockVectra Docs
 summary: 'Remote MCP server for BlockVectra docs: supported chains and their methods, live status, per-method CU pricing, error lookup and API key signup steps for multi-chain JSON-RPC and the Data API. No API key needed.'
 category: development
 tags:

@@ -1,4 +1,4 @@
-name: EffectHub Catalog MCP
+name: EffectHub Catalog
 summary: Search 3,300+ AI tools by name, category or task, read a tool's Effect score, dated pricing and alternatives, and compare two tools side by side. Remote Streamable HTTP server at https://effecthub.net/api/mcp, no API key.
 category: search
 tags:

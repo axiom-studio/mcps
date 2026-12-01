@@ -1,4 +1,4 @@
-name: smsverbot-mcp
+name: SMSVerBot
 summary: 'SMS verification for AI agents: buy a real number, get the code, cancel with refund.'
 category: communication
 tags:

@@ -1,4 +1,4 @@
-name: Google Ads MCP by Markifact
+name: Google Ads by Markifact
 summary: 'Google Ads MCP server for Claude, ChatGPT, Codex, Cursor and any MCP client: reports, search terms, negatives, budgets, bids, campaign creation and Performance Max, with approval on every write. Hosted by Markifact, OAuth login, nothing to install locally.'
 category: marketing
 tags:

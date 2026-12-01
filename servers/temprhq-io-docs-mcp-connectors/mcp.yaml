@@ -1,4 +1,4 @@
-name: Tempr MCP Connector
+name: Tempr
 summary: One OAuth connector URL that gives Claude, ChatGPT and Claude Code your team's remote MCP servers, with Tool Packs, guardrails and a request log.
 category: development
 tags:

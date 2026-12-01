@@ -1,4 +1,4 @@
-name: Upcheck MCP
+name: Upcheck
 summary: Website monitoring from any MCP client. Ask what is down, why a certificate alert fired, or add the hostname you just deployed. Manage uptime, SSL, DNS, domain, keyword, page-change and port checks and their alert rules with one organization API key.
 category: development
 tags:

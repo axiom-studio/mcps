@@ -1,4 +1,4 @@
-name: 'Bewary: Scam and Phishing Check MCP Server'
+name: 'Bewary: Scam and Phishing Check'
 summary: 'Security MCP server for scam, phishing and fraud checks: verifies whether URLs, domains, phone numbers, emails, crypto wallets and IBANs are malicious, each with a verdict and the evidence behind it.'
 category: finance
 tags:

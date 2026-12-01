@@ -1,4 +1,4 @@
-name: AgentX x402 Services (paid MCP tools)
+name: AgentX x402 Services
 summary: All 26 AgentX paid micro-services as MCP tools, including weather, site health, security headers, SEO audit, WebMCP check, CISA KEV/CVE checks, crypto and Polymarket data, email DNS, FX rates, BTC fees, AI classification and keyword extraction. Read-only except one order tool behind explicit user confirmation; unpaid calls surface the x402 402 challenge (USDC on Base + Solana).
 category: other
 tags:

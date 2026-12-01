@@ -1,4 +1,4 @@
-name: Giggy Speech MCP
+name: Giggy Speech
 summary: 'Remote MCP server for adding Giggy voice AI to compatible clients: free Batch TTS/STT and aggressively priced streaming TTS at $10 per million characters and STT at $0.08 per input audio hour. API key required.'
 category: development
 tags:

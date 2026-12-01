@@ -1,4 +1,4 @@
-name: Gloom MCP
+name: Gloom
 summary: Hosted MCP server from Gloom, the open-source Bloomberg-style terminal. Quotes, financials, options, SEC filings, macro and news for Claude, ChatGPT, Cursor and Codex.
 category: finance
 tags:

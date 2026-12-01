@@ -1,4 +1,4 @@
-name: DNS-DATA Remote MCP
+name: DNS-DATA
 summary: Use AI assistants to access your authorized Windows and macOS computers through OAuth-secured remote MCP for file operations, system information and permitted terminal commands.
 category: development
 tags:

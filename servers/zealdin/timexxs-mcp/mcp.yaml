@@ -1,4 +1,4 @@
-name: Timexxs MCP
+name: Timexxs
 summary: 'Remote MCP server (Streamable HTTP, OAuth 2.1) for AI content creation and multi-platform short-video publishing (Douyin, Kuaishou, Xiaohongshu, WeChat Channels). Endpoints: https://mcp.timexxs.com/kgc , /ks , /kf'
 category: marketing
 tags:

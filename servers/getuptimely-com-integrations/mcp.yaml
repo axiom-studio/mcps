@@ -1,4 +1,4 @@
-name: Uptimely MCP
+name: Uptimely
 summary: Manage uptime monitors, incidents and status pages, and read check results, in Uptimely. Remote server with OAuth sign-in.
 category: development
 tags:

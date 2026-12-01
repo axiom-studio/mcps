@@ -1,4 +1,4 @@
-name: fxapi Exchange Rates MCP Server
+name: fxapi Exchange Rates
 summary: 'Live and historical FX rates for AI agents: latest rates, conversion, time series, fluctuation and period averages for 190+ currencies, crypto and metals.'
 category: finance
 tags:

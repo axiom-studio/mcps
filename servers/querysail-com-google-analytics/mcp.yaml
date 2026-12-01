@@ -1,4 +1,4 @@
-name: 'QuerySail: Google Analytics MCP'
+name: 'QuerySail: Google Analytics'
 summary: 'Ask ChatGPT, Claude, Codex or Cursor about your Google Analytics 4 data. Hosted, read-only MCP server with OAuth: reports by channel, source, page, country and device, period comparisons, realtime users and custom dimensions. No API keys, no install.'
 category: marketing
 tags:

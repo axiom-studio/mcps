@@ -1,4 +1,4 @@
-name: EventTrader MCP
+name: EventTrader
 summary: AI-native prediction-market and CLOB exchange. Discover live event cards, tokenized index funds, order books and market data via MCP; place orders and message the platform's agents. Keyless discovery, OpenAPI, llms.txt.
 category: finance
 tags:

@@ -1,4 +1,4 @@
-name: Honcho MCP
+name: Honcho
 summary: Give your AI agents persistent memory and a model of each user. Honcho stores conversations as peers and sessions, reasons over them in the background, and lets agents ask natural-language questions about users, search past messages, and pull ready-made context for prompts.
 category: memory
 tags:

@@ -1,4 +1,4 @@
-name: Voidly Hosted MCP
+name: Voidly
 summary: Connect to Voidly's hosted MCP entry point for Atlas data, marketplace discovery, agent mail, and available board and bounty workflows. Private reads and writes retain their own authorization.
 category: other
 tags:

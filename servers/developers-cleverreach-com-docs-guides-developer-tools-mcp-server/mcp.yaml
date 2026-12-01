@@ -1,4 +1,4 @@
-name: CleverReach MCP Server
+name: CleverReach
 summary: Official MCP server for CleverReach, the GDPR-compliant email marketing platform made in Germany. Connect Claude, ChatGPT, Cursor and other AI assistants to your CleverReach account via OAuth 2.0 to manage groups, attributes and segments, create and edit mailing drafts, and analyze campaign reports in natural language.
 category: marketing
 tags:

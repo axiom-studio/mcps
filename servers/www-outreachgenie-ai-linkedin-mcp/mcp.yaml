@@ -1,4 +1,4 @@
-name: OutreachGenie MCP
+name: OutreachGenie
 summary: Free hosted MCP server for OutreachGenie prospect lists, outreach flows, campaign drafts and content. OAuth scopes access to the workspace selected at sign-in. The separate browser companion performs LinkedIn actions. Submitted by Moez Zhioua, founder.
 category: marketing
 tags:

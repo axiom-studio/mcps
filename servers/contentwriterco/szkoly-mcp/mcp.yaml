@@ -1,4 +1,4 @@
-name: Szkoły PL (szkoly-mcp)
+name: Szkoły PL
 summary: 'Schools in Poland for AI agents: the official register of schools and kindergartens (Ministry of Education, SIO) with pupils and addresses, plus per-school eighth-grade exam and matura results (CKE) for the last three years vs county and national averages. Search by town, gmina or address. Free, no API key.'
 category: other
 tags:

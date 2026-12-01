@@ -1,4 +1,4 @@
-name: PostHog MCP
+name: PostHog
 summary: Integrates with PostHog for feature flag management and error tracking.
 category: development
 tags:

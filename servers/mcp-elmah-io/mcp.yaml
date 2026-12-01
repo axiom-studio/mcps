@@ -1,4 +1,4 @@
-name: elmah.io MCP
+name: elmah.io
 summary: The elmah.io MCP server allows AI assistants to interact directly with your error logs, deployments, and organization statistics. Debug production issues faster than ever before.
 category: development
 tags:

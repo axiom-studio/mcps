@@ -1,4 +1,4 @@
-name: Spottable Marketplace MCP
+name: Spottable Marketplace
 summary: Search Facebook Marketplace by item, location and budget. Inspect listing details and photos, and analyze price, condition and possible red flags. Hosted remote MCP with OAuth. Requires paid Spottable Pro or Max; uses shared credits. Read-only.
 category: search
 tags:

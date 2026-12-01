@@ -1,4 +1,4 @@
-name: eriShield B2B KYB & Compliance MCP
+name: eriShield B2B KYB & Compliance
 summary: Automated B2B Vendor KYB & Regulatory Compliance MCP server verifying GLEIF LEI, EU VIES VAT, US SEC EDGAR, HHS NPI, and NIS2/GDPR/EAA domain security posture.
 category: finance
 tags:

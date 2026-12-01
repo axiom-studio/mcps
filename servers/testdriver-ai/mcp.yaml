@@ -1,4 +1,4 @@
-name: TestDriver MCP
+name: TestDriver
 summary: TestDriver automatically runs every pull request in a real desktop sandbox, finds bugs, and builds regression tests.
 category: development
 tags:

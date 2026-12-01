@@ -1,4 +1,4 @@
-name: Reeling MCP
+name: Reeling
 summary: Open-source MCP adapter for Reeling social video scheduling, delivery-status checks and available analytics. Runs locally or over hosted Streamable HTTP; requires a Reeling API key and eligible connected channels.
 category: marketing
 tags:

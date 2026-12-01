@@ -1,4 +1,4 @@
-name: Recipe Nutrition Calculator MCP
+name: Recipe Nutrition Calculator
 summary: Recipe calories and macros per serving from USDA FoodData Central with FDA label rounding
 category: other
 tags:

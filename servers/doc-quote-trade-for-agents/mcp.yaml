@@ -1,4 +1,4 @@
-name: Quote.Trade MCP Adapter
+name: Quote.Trade
 summary: 'Official hosted MCP for Quote.Trade: market data, account/positions/risk, orders and cancels, deposits, and stablecoin withdrawals to the user''s own wallet.'
 category: finance
 tags:

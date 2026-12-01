@@ -1,4 +1,4 @@
-name: SnapVisor MCP
+name: SnapVisor
 summary: Review visual regression builds, approve or reject screenshot changes, and manage SnapVisor projects. Remote server with OAuth sign-in.
 category: development
 tags:

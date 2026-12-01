@@ -1,4 +1,4 @@
-name: Social Research MCP
+name: Social Research
 summary: 'Social listening for AI agents over one remote MCP endpoint: Reddit, X, Threads, LinkedIn posts, YouTube transcripts, Google News and Google Trends. 8 tools. Hosted on Apify, pay per result, and a search that comes back empty is not billed.'
 category: web-scraping
 tags:

@@ -1,4 +1,4 @@
-name: GitHub MCP
+name: GitHub
 summary: Official GitHub MCP server for repository search, issues, pull requests, code context, and GitHub workflows in MCP-compatible AI clients.
 category: version-control
 tags:

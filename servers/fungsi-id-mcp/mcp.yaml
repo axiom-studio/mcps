@@ -1,4 +1,4 @@
-name: Fungsi.id MCP
+name: Fungsi.id
 summary: Read-only MCP access to Indonesian job listings, company details and job-search filters. Free hosted endpoint with no authentication.
 category: search
 tags:

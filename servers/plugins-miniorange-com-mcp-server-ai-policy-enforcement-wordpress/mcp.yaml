@@ -1,4 +1,4 @@
-name: WordPress MCP Server
+name: WordPress
 summary: Secure MCP server for WordPress that connects ChatGPT, Claude, Cursor and other AI agents with policy-based access control, approvals, and audit logs.
 category: other
 tags:

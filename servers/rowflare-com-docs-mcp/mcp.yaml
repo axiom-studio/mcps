@@ -1,4 +1,4 @@
-name: Rowflare MCP
+name: Rowflare
 summary: 'Built-in MCP server of Rowflare, an open-source Airtable alternative: read and write records, create tables and fields, and get grouped totals in your own bases.'
 category: database
 tags:

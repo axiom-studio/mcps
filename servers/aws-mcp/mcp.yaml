@@ -1,4 +1,4 @@
-name: AWS MCP Server
+name: AWS
 summary: The AWS MCP Server gives agents authenticated access to AWS through a small set of tools. It can call any of the 15,000+ AWS API operations with your IAM permissions, run short Python scripts in a sandbox that has no network access, and search current AWS documentation and best practices.
 description: |-
   # AWS MCP Server

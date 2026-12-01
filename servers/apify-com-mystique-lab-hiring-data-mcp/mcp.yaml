@@ -1,4 +1,4 @@
-name: MYSTIQUE Hiring & Jobs Data MCP Server
+name: MYSTIQUE Hiring & Jobs Data
 summary: Live ATS hiring velocity and job openings MCP server querying Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday career boards, and Bluesky signals via Streamable HTTP.
 category: web-scraping
 tags:

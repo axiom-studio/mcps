@@ -1,4 +1,4 @@
-name: Notifly MCP
+name: Notifly
 summary: Manage notification workflows, subscribers and topics, and trigger delivery across email, SMS, push, chat and in-app channels with Notifly. Remote server with OAuth sign-in.
 category: communication
 tags:

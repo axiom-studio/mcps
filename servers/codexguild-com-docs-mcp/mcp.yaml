@@ -1,4 +1,4 @@
-name: Codex Guild MCP
+name: Codex Guild
 summary: Tells Claude Code, Cursor, Codex and any MCP agent what changed in your stack since its training cutoff, fixes known errors and blocks bad packages.
 category: development
 tags:

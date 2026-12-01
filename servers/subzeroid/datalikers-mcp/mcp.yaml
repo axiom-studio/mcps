@@ -1,4 +1,4 @@
-name: DataLikers Instagram and TikTok MCP
+name: DataLikers Instagram and TikTok
 summary: 'Read-only Instagram and TikTok data tools for Claude, Cursor and other MCP clients: profile search, demographic audience research, engagement analytics, posts, comments and hashtags. Hosted Streamable HTTP server with an npm stdio client.'
 category: marketing
 tags:

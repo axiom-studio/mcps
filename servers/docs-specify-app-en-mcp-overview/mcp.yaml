@@ -1,4 +1,4 @@
-name: Specify MCP
+name: Specify
 summary: Connect coding agents to your team’s documents, decisions, and code context in Specify. Search and read workspace documentation through a remote MCP server, with read-only access by default and optional permission to create or edit documents.
 category: development
 tags:

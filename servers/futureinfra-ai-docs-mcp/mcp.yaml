@@ -1,4 +1,4 @@
-name: FutureInfra MCP
+name: FutureInfra
 summary: Manage cloud servers, Docker deployments, domains and DNS through FutureInfra's hosted MCP connection.
 category: cloud-service
 tags:

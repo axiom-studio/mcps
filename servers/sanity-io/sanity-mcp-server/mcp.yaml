@@ -1,4 +1,4 @@
-name: Sanity MCP Server
+name: Sanity
 summary: Connects Sanity projects with AI tools, allowing AI models to understand content structure and perform operations using natural language.
 category: database
 tags:

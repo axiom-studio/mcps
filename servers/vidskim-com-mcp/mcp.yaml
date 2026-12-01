@@ -1,4 +1,4 @@
-name: Vidskim YouTube MCP
+name: Vidskim YouTube
 summary: 'Remote MCP server that lets Claude, ChatGPT, Claude Code and Cursor read YouTube videos: transcripts with clickable timestamps, chapters, search inside a video, YouTube search and a channel''s latest uploads. OAuth sign-in, no API keys. Free plan: 30 videos a month.'
 category: productivity
 tags:

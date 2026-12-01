@@ -1,4 +1,4 @@
-name: Leki PL (leki-mcp)
+name: Leki PL
 summary: 'Polish medicines for AI agents: official prices of refunded drugs, how much the patient pays, cheaper equivalents (same substance, strength and pack), free drugs for 65+/children/pregnant, prescription status and leaflets. Ministry of Health refund list + Medicinal Products Register. Free, no API key.'
 category: other
 docs_url: https://github.com/ContentWriterco/leki-mcp

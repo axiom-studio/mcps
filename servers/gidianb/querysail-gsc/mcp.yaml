@@ -1,4 +1,4 @@
-name: 'QuerySail: Google Search Console MCP'
+name: 'QuerySail: Google Search Console'
 summary: 'Ask ChatGPT, Claude, Codex or Cursor about your Google Search Console data. Hosted, read-only MCP server with OAuth: search performance by query, page, country and device, period comparisons, URL inspection and sitemaps. No API keys, no install.'
 category: marketing
 tags:

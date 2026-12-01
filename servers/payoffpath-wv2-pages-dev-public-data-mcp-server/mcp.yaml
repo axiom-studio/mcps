@@ -1,4 +1,4 @@
-name: Public Data MCP (Clearline Labs)
+name: Public Data (Clearline Labs)
 summary: 'Remote MCP server with 7 tools over official US public data: CPSC/FDA/USDA/NHTSA recalls, federal contract winners, IRS income by ZIP, new Texas businesses, WHOIS/DNS and tech stacks.'
 category: search
 tags:

@@ -1,4 +1,4 @@
-name: Vedokrok MCP
+name: Vedokrok
 summary: Read-only MCP access to Vedokrok’s public library of methods and ideas. Search and fetch versioned items with sources, use conditions and limits. No authentication or autonomous account access.
 category: search
 tags:

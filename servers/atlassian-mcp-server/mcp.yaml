@@ -1,4 +1,4 @@
-name: Atlassian MCP Server
+name: Atlassian
 summary: Official Atlassian MCP server for connecting AI agents to Jira, Confluence, Opsgenie, and other Atlassian products.
 category: productivity
 tags:

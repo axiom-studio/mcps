@@ -1,4 +1,4 @@
-name: Bridge Watch MCP
+name: Bridge Watch
 summary: 'Zero-dependency MCP stdio bridge for Bridge Watch: 104,209 on-chain address labels + 7 x402-metered tools on Base.'
 category: development
 tags:

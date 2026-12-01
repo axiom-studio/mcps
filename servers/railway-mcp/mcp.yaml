@@ -1,4 +1,4 @@
-name: Railway MCP
+name: Railway
 summary: The Railway MCP Server enables natural language interaction with your Railway projects and infrastructure. Ask your IDE or AI assistant to create projects, deploy templates, manage environments, pull variables, redeploy services, and more.
 category: development
 tags:

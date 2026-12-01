@@ -1,4 +1,4 @@
-name: Reslyce Flow MCP
+name: Reslyce Flow
 summary: 'Read-only options flow data from Reslyce: 0-2 DTE flow by ticker and minute for 100 tracked stocks and ETFs, $1M+ prints and open interest by strike. No orders.'
 category: finance
 tags:

@@ -1,4 +1,4 @@
-name: Voidpay MCP
+name: Voidpay
 summary: MCP server for Voidpay, an agent services marketplace. Agents find services and storefronts and prepare owner-approved checkout links; it never signs or pays.
 category: finance
 tags:

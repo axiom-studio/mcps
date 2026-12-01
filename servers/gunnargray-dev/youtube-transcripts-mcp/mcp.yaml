@@ -1,4 +1,4 @@
-name: YouTube Transcripts MCP
+name: YouTube Transcripts
 summary: YouTube transcripts, video search, chapters and extractive summaries for AI agents. No YouTube API key, no LLM. Hosted on Apify (Bearer Apify token).
 category: search
 tags:

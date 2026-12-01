@@ -1,4 +1,4 @@
-name: Subdomain Finder MCP
+name: Subdomain Finder
 summary: Passive subdomain enumeration from certificate transparency logs and DNS
 category: development
 tags:

@@ -1,4 +1,4 @@
-name: Nunify MCP Server
+name: Nunify
 summary: MCP server that enables AI assistants like Claude and ChatGPT to retrieve event data and execute event management operations in Nunify event platform.
 category: productivity
 tags:

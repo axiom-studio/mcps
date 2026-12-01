@@ -1,4 +1,4 @@
-name: IndiaCos MCP Server
+name: IndiaCos
 summary: 'Indian company, LLP, GST, PAN and director records for AI agents: verify a GSTIN or CIN, check court cases and MCA disqualification flags, and build lead lists by category and city across 3.7M companies and 5.2M GST registrations.'
 category: finance
 tags:

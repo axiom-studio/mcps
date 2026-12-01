@@ -1,4 +1,4 @@
-name: Reduck MCP
+name: Reduck
 summary: Reduck MCP allows agents to discover, run and create browser automation scripts that serve as tools. Scripts run in your own Chrome, through our extension, which allows your agent to work where you are logged in — no credentials exposure, and same fingerprints so no bot detection.
 category: web-scraping
 tags:

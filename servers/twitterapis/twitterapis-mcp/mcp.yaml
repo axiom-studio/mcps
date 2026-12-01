@@ -1,4 +1,4 @@
-name: TwitterAPIs MCP
+name: TwitterAPIs
 summary: 112 Twitter/X endpoints (68 reads, 44 writes) behind one hosted key or an MCP server for Claude and Cursor. $0.50 free credits at signup, no card needed.
 category: communication
 tags:

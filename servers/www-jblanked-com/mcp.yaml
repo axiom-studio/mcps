@@ -1,4 +1,4 @@
-name: JBlanked MCP
+name: JBlanked
 summary: Build and share MicroPython "Picoware" apps for supported devices, and pull market-calendar and backtesting data
 category: development
 tags:

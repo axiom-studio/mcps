@@ -1,4 +1,4 @@
-name: HaberChat WhatsApp MCP Server
+name: HaberChat WhatsApp
 summary: Connect WhatsApp to Claude, ChatGPT or any MCP client. Read and send messages and manage chats, contacts, labels, groups and campaigns across your HaberChat numbers. Remote server; needs a HaberChat account.
 category: communication
 tags:

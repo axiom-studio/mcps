@@ -1,4 +1,4 @@
-name: Warden MCP
+name: Warden
 summary: Remote MCP server for AI agents to find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc via Warden Token Terminal.
 category: finance
 tags:

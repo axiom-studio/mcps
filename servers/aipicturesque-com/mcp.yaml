@@ -1,4 +1,4 @@
-name: Picturesque AI MCP
+name: Picturesque AI
 summary: 'Remote HTTP MCP server for Picturesque AI (endpoint: https://aipicturesque.com/mcp). Lets Cursor, Claude Code and other MCP clients generate images, videos and audio with 100+ models (Kling, Veo, SeeDance, Nano Banana Pro, Flux, Suno, ElevenLabs) using your Picturesque credit wallet.'
 category: design
 tags:

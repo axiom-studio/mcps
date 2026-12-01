@@ -1,4 +1,4 @@
-name: CleanAudio MCP
+name: CleanAudio
 summary: 'Hosted audio editing MCP: remove background noise and silences, cut and join clips, and text to speech, with no FFmpeg install.'
 category: productivity
 tags:

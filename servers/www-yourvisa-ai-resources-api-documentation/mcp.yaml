@@ -1,4 +1,4 @@
-name: YourVisa Travel Visa MCP
+name: YourVisa Travel Visa
 summary: Read-only remote MCP server that lets AI assistants look up visa, eVisa, ETA and ESTA requirements and fees by country and get official application links. API key required.
 category: other
 tags:

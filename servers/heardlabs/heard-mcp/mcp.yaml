@@ -1,4 +1,4 @@
-name: Heard MCP
+name: Heard
 summary: 'Heard (heard.dev), the voice layer for coding agents: cloud agents (Claude, ChatGPT, Devin, Copilot coding agent) send progress updates that the Heard macOS app reads aloud. Submitted by the Heard team.'
 category: development
 tags:

@@ -1,4 +1,4 @@
-name: UdayBooking MCP Server
+name: UdayBooking
 summary: Read-only MCP server that lets Claude and other AI agents search UdayBooking's scheduling docs, guides, help centre, pricing and FAQs. Remote endpoint, no API key.
 category: productivity
 tags:

@@ -1,4 +1,4 @@
-name: Stripe MCP
+name: Stripe
 summary: Official Stripe MCP server and agent toolkit for working with Stripe customers, payments, subscriptions, refunds, invoices, and billing operations.
 category: cloud-service
 tags:

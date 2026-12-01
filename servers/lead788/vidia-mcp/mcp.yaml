@@ -1,4 +1,4 @@
-name: VIDIA MCP
+name: VIDIA
 summary: Quote, create, track and download AI videos through MCP, with explicit approval before paid production. Connect AI agents to VIDIA through its hosted MCP server or Node.js stdio bridge.
 category: design
 tags:

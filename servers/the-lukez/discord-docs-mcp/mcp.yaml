@@ -1,4 +1,4 @@
-name: Discord Docs MCP
+name: Discord Docs
 summary: A public, authless MCP server that gives AI assistants fast, precise access to Discord's developer documentation, with search, section retrieval, and endpoint/object/enum lookups.
 category: development
 tags:

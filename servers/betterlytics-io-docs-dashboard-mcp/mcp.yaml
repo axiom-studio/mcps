@@ -1,4 +1,4 @@
-name: Betterlytics MCP
+name: Betterlytics
 summary: 'Lets AI assistants such as Claude, Cursor, VS Code and Codex query a Betterlytics dashboard over remote streamable HTTP: traffic, funnels, user journeys, errors, uptime monitors and incidents. Betterlytics is web analytics for your whole site.'
 category: marketing
 tags:

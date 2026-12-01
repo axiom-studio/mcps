@@ -1,4 +1,4 @@
-name: fynk MCP
+name: fynk
 summary: Contract management (CLM) for AI assistants. Search and analyze contracts; draft agreements, NDAs, offers and quotes from templates, from scratch or from uploaded PDFs; fill in parties, signatories and dynamic fields; manage templates, metadata, tags and teams; and move contracts through review and e-signature. OAuth sign-in; every action runs with the user's own fynk permissions.
 category: productivity
 tags:

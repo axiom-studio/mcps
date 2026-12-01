@@ -1,4 +1,4 @@
-name: Indian-Legal-MCP
+name: Indian Legal
 summary: An advanced MCP server that connects AI agents directly to 10 major Indian Legal Acts(BNS, BNSS, BSA, IPC, CrPC, IEA, COI, MVA, NIA, CPC) featuring guided tool orchestration, dynamic act metadata, and 15 native prompt workflows.
 category: other
 tags:

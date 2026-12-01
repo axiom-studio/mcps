@@ -1,4 +1,4 @@
-name: Clientell Salesforce MCP
+name: Clientell Salesforce
 summary: 'Salesforce MCP server: give your AI assistant a live map of your Salesforce org (objects, fields, flows, Apex, permissions). Ask questions, trace dependencies, and make changes you approve first.'
 category: database
 tags:

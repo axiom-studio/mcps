@@ -1,4 +1,4 @@
-name: PriceTracker GLP-1 MCP
+name: PriceTracker GLP-1
 summary: Read-only MCP server for GLP-1 (semaglutide, tirzepatide) cash prices, price history and price index from PriceTracker GLP-1. No API key required.
 category: finance
 tags:

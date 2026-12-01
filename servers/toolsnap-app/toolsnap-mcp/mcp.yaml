@@ -1,4 +1,4 @@
-name: ToolSnap MCP
+name: ToolSnap
 summary: 'Deterministic microtools for AI agents: 47 tools, 36 free. Free fetch_extract turns a URL into clean text with a median 98.1% fewer tokens than raw HTML; also PDF text, CSV/JSON queries, sitemaps, feeds, metadata. Paid tools from $0.02 USDC via x402.'
 category: web-scraping
 tags:
