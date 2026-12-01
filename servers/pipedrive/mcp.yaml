@@ -1,0 +1,18 @@
+name: Pipedrive
+summary: Work with deals, leads, contacts, activities, products, projects and mail in a Pipedrive CRM account.
+description: |-
+  Pipedrive's official MCP server. Search and update deals, leads, people and organizations, log and schedule activities, manage products and projects, and read or send mail from a Pipedrive account.
+
+  Sign-in uses OAuth on Pipedrive's own page; what the assistant can do follows the permissions of the signed-in user.
+category: marketing
+tags:
+  - crm
+  - sales
+  - deals
+  - remote-mcp
+official: true
+website_url: https://www.pipedrive.com
+endpoints:
+  - url: https://mcp.pipedrive.ai/mcp
+    transport: streamable-http
+    auth: oauth
