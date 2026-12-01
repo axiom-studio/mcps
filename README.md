@@ -50,6 +50,7 @@ Each endpoint:
 | `url` | `https://` URL of the remote MCP endpoint |
 | `transport` | `streamable-http` or `sse` |
 | `auth` | `oauth`, `api-key`, `signed` (each request signed, e.g. AWS SigV4 on `<service>.<region>.api.aws`), `none` or `unknown` |
+| `scopes` | optional, `oauth` only: up to 32 unique OAuth scopes to request instead of the server's advertised `scopes_supported`. Use it when the server's list does not work as a request, e.g. GitHub, which advertises scopes that others imply (`read:packages` under `write:packages`) and leaves the implied ones out of the grant |
 
 Example:
 

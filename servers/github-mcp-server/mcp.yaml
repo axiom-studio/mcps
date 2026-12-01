@@ -16,3 +16,12 @@ endpoints:
   - url: https://api.githubcopilot.com/mcp/
     transport: streamable-http
     auth: oauth
+    scopes:
+      - repo
+      - read:org
+      - read:user
+      - user:email
+      - write:packages
+      - project
+      - gist
+      - notifications

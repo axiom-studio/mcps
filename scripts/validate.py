@@ -135,6 +135,9 @@ def main():
             dup = sorted({u for u in urls if urls.count(u) > 1})
             if dup:
                 err(f"{where}/mcp.yaml", f"duplicate endpoint url: {', '.join(map(str, dup))}")
+            for e in eps:
+                if isinstance(e, dict) and "scopes" in e and e.get("auth") != "oauth":
+                    err(f"{where}/mcp.yaml", f"scopes on {e.get('url')} need auth: oauth")
 
     lower = {}
     for slug in servers:

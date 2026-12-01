@@ -38,7 +38,14 @@
         "properties": {
           "url": {"type": "string", "pattern": "^https://\\S+$"},
           "transport": {"enum": ["streamable-http", "sse"]},
-          "auth": {"enum": ["oauth", "api-key", "signed", "none", "unknown"]}
+          "auth": {"enum": ["oauth", "api-key", "signed", "none", "unknown"]},
+          "scopes": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 32,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[\\x21\\x23-\\x5b\\x5d-\\x7e]{1,128}$"}
+          }
         }
       }
     }
