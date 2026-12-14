@@ -1,13 +1,17 @@
 name: MimikFlow
-summary: Supervise and steer automated B2B LinkedIn prospecting, campaigns, conversations, leads and meetings from your AI assistant.
+summary: Work the hot B2B leads MimikFlow finds (dated buying signals, post engagers, profile visitors) from your AI assistant, with follow-ups across LinkedIn, email and WhatsApp, who to call first, AI-drafted replies to approve and booked meetings.
 category: marketing
 tags:
   - ai-agent
   - communication
   - crm
   - marketing-automation
+  - sales
   - workflow-automation
+official: true
+registry_name: com.mimikflow/mcp
 docs_url: https://mimikflow.com/features/mcp
+website_url: https://mimikflow.com
 endpoints:
   - url: https://mimikflow.com/api/mcp
     transport: streamable-http
