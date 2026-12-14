@@ -1,0 +1,20 @@
+name: Fold
+summary: Ask about bank accounts, cards, spending, mutual funds, stocks, EPF and net worth tracked in a Fold account.
+description: |-
+  Fold's official MCP server. Fold is an Indian money manager that links bank accounts, credit cards, loans, mutual funds, stocks and EPF through RBI's Account Aggregator. Its tools list transactions and recurring expenses, summarize spending, and report balances, holdings, credit score and net worth over time.
+
+  Sign-in uses OAuth on Fold's own page. MCP comes with Fold Plus and Fold Believer; turn it on in the Fold app under Profile → MCP first.
+category: finance
+tags:
+  - personal-finance
+  - banking
+  - investments
+  - india
+  - remote-mcp
+official: true
+docs_url: https://fold.money/mcp
+website_url: https://fold.money
+endpoints:
+  - url: https://mcp.fold.money/mcp
+    transport: streamable-http
+    auth: oauth
