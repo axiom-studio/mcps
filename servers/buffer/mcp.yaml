@@ -1,0 +1,20 @@
+name: Buffer
+summary: Draft, schedule and manage social media posts, ideas and channels in a Buffer account, and read post insights.
+description: |-
+  Buffer's official MCP server. Draft and schedule posts across connected social channels, manage ideas, notes, snippets and media assets, reply to engagements, and read post insights from a Buffer account.
+
+  Sign-in uses OAuth on Buffer's own page; what the assistant can do follows the permissions of the signed-in user.
+category: marketing
+tags:
+  - social-media
+  - scheduling
+  - marketing
+  - remote-mcp
+official: true
+registry_name: com.buffer/mcp
+docs_url: https://developers.buffer.com/guides/integrations/mcp.html
+website_url: https://buffer.com
+endpoints:
+  - url: https://mcp.buffer.com/mcp
+    transport: streamable-http
+    auth: oauth
