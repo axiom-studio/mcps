@@ -1,5 +1,5 @@
-name: BOIM 보임 — Korea vendor directory
-summary: Read-only remote MCP server for Korean sign, signage, traffic-safety and print vendors, built from Korean public procurement, apartment bid and local shop data.
+name: BOIM 보임 — Korea business directory
+summary: Read-only remote MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets.
 category: search
 tags:
   - business-operations
