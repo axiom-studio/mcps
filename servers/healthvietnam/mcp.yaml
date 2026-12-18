@@ -1,0 +1,23 @@
+name: HealthVietnam
+summary: Search evidence-based medical guides, knowledge graphs, and 37 stateless clinical and nutrition calculators over zero-auth read-only Streamable HTTP MCP.
+description: |-
+  HealthVietnam's remote MCP server exposes 11 read-only tools covering bilingual and 15-language clinical guides, medical knowledge graphs, Vietnam healthcare job search, and 37 evidence-based health calculators (BMI with WHO Asia-Pacific cutoffs, eGFR, HbA1c, FIB-4, HOMA-IR, pediatric percentiles, and Vietnam BHYT insurance benefits).
+
+  All outputs are informational and non-diagnostic; avoid sending identifiable PHI in tool queries. Calls require a standard non-scraper `User-Agent` header.
+
+  [MCP documentation](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) · [SKILL.md library](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills) · [OpenAPI 3.1](https://healthvietnam.com/openapi.json)
+category: search
+tags:
+  - health
+  - medical
+  - nutrition
+  - clinical-calculators
+  - research
+  - remote-mcp
+official: true
+docs_url: https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp
+website_url: https://healthvietnam.com
+endpoints:
+  - url: https://healthvietnam.com/mcp
+    transport: streamable-http
+    auth: none
