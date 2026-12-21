@@ -7,4 +7,4 @@ docs_url: https://github.com/mnemoverse/mcp-memory-server
 endpoints:
   - url: https://mcp.mnemoverse.com/mcp
     transport: streamable-http
-    auth: unknown
+    auth: oauth
