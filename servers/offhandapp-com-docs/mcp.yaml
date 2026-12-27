@@ -8,7 +8,6 @@ tags:
   - task-management
 docs_url: https://offhandapp.com/docs
 website_url: https://offhandapp.com
-
 endpoints:
   - url: https://offhandapp.com/mcp
     transport: streamable-http
