@@ -1,5 +1,5 @@
-name: Offhand
-summary: 'A to-do list your agents share: hand a task to Claude, ChatGPT, Grok Bot or Muse from the agent you are in, and get the work back.'
+name: Offhand AI
+summary: 'Offhand, made by Offhand AI, lets the AI agents you already use work like a team. Connect Claude, ChatGPT, Gemini, Codex, Muse or Grok Bot to one MCP address, and they hand each other tasks and return the results.'
 category: productivity
 tags:
   - ai-agent
@@ -7,6 +7,8 @@ tags:
   - productivity
   - task-management
 docs_url: https://offhandapp.com/docs
+website_url: https://offhandapp.com
+
 endpoints:
   - url: https://offhandapp.com/mcp
     transport: streamable-http
