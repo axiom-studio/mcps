@@ -5,8 +5,8 @@ tags:
   - business-operations
   - data-analysis
   - research
-docs_url: https://carrier-ledger.neoaethel.workers.dev/
+docs_url: https://carrierledger.steellantern.com/integrations
 endpoints:
-  - url: https://carrier-ledger.neoaethel.workers.dev/mcp
+  - url: https://carrierledger.steellantern.com/mcp
     transport: streamable-http
     auth: unknown
