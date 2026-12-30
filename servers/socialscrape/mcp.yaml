@@ -1,0 +1,15 @@
+name: SocialScrape
+summary: Read social media profiles, posts, comments, search results, ads and video transcripts from 29 platforms. Paid, with free credits at sign-up.
+category: marketing
+tags:
+  - social-media
+  - search
+  - transcripts
+  - ads
+official: true
+docs_url: https://socialscrape.dev/docs/mcp
+website_url: https://socialscrape.dev
+endpoints:
+  - url: https://api.socialscrape.dev/mcp
+    transport: streamable-http
+    auth: oauth
