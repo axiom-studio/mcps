@@ -1,0 +1,20 @@
+name: Altworthy
+summary: Find alternatives to Big Tech apps and compare up to four products by owner, pricing and license, with dated sources.
+description: |-
+  Ask for free alternatives to Gmail, then compare Proton Mail and Tuta. Check who owns each service and follow the source for each verified fact.
+
+  Ten lookup tools need no account or API key. The daily limit is 1,000 products returned per person or address. Submitting a product or correction and checking its status require OAuth.
+category: search
+tags:
+  - software
+  - alternatives
+  - research
+  - ownership
+official: true
+registry_name: com.altworthy/directory
+docs_url: https://altworthy.com/agents
+website_url: https://altworthy.com/
+endpoints:
+  - url: https://altworthy.com/mcp
+    transport: streamable-http
+    auth: none
